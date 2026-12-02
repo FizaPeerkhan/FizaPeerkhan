@@ -30,65 +30,6 @@ I am looking for **Data Analyst, Python Developer, and SQL Developer** roles. I 
 
 ---
 
-## 💭 Featured Data Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 Netflix Churn Prediction
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/FizaPeerkhan/Customer-Churn-Analysis)
-
-**98.6% accuracy** · AUC **0.997** via Gradient Boosting
-- EDA → feature engineering → class imbalance handling
-- Deployed interactive prototype on Streamlit
-
-`Python · Scikit-learn · Pandas · Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍽️ Zomato Ratings Analysis
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/FizaPeerkhan/Statistical-Analysis-of-Factors-Affecting-Customer-Ratings-of-Restaurants)
-
-Statistical study on **10,000+ restaurant records**
-- t-tests, ANOVA, chi-square on delivery & booking data
-- Key finding: price ≠ satisfaction *(p > 0.05)*
-
-`Python · SciPy · Seaborn · Matplotlib`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ SafePlate — Food Safety Platform
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/FizaPeerkhan/Food-Safety-and-Transparency-Platform)
-
-OCR + database hybrid · **202 products · 462 ingredients**
-- Ingredient risk classification & disease-specific alerts
-- Rule-based dietary recommendations
-
-`Flask · MySQL · JavaScript · OCR`
-
-</td>
-<td width="50%" valign="top">
-
-### 💝 Hope — Donation Management Platform
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/FizaPeerkhan/HOPE-Donation-Website-Project)
-
-NGO ↔ Donor matching platform
-- NLP chatbot (TF-IDF + Naive Bayes)
-- NGO verification & donation tracking
-
-`Django · SQLite · JavaScript · NLP`
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🛠️ Languages and Tools:
 
 <div align="center">
@@ -111,11 +52,11 @@ NGO ↔ Donor matching platform
 
 | Certification | Issuer | Achievement |
 |---|---|---|
-| Python for Data Science | NPTEL | Elite + **Top 1%** nationwide |
-| Machine Learning, Deep Learning & Statistics | MITx MicroMasters | Completed |
-| Python | Samsung Innovation Campus | Completed |
-| SQL | HackerRank | Beginner, Intermediate & **Advanced** |
-| Smart India Hackathon | Govt. of India | Participant |
+| Python for Data Science | NPTEL | 🥇 Elite + **Top 1%** nationwide |
+| Machine Learning, Deep Learning & Statistics | MITx MicroMasters | ✅ Completed |
+| Python | Samsung Innovation Campus | ✅ Completed |
+| SQL | HackerRank | ✅ Beginner, Intermediate & **Advanced** |
+| Smart India Hackathon | Govt. of India | 🏅 Participant |
 
 ---
 
