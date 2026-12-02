@@ -27,8 +27,8 @@
 
 ## 👨‍💻 About Me
 
-```python
-fystique = {
+
+Fiza Peerkhan = {
     "role"       : "Undergraduate Data Science Engineering Student",
     "focus"      : ["Logic Building", "Problem Solving", "AI/ML", "Clean Code"],
     "languages"  : ["Python", "C", "Java"],
